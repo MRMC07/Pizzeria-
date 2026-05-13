@@ -3,18 +3,14 @@ import java.util.Stack;
 
 public class Pizza {
 
-    // Tamaño de pizza
     private String tamano;
 
-    // Extra queso
     private boolean extraQueso;
 
-    // todos los ingredientes actuales en la pizza 
-
+    // todos los ingredientes actuales en la pizza
     private ArrayList<Ingrediente> ingredientes;
 
-    // Aca se usa un stack para guarda el historial y así poder deshacer
-    */
+    // Aca se usa un stack para guardar el historial y así poder deshacer
     private Stack<Ingrediente> historial;
 
     public Pizza(String tamano, boolean extraQueso) {
@@ -26,12 +22,12 @@ public class Pizza {
         historial = new Stack<>();
     }
 
-    // Se agregan ingrediente
+    // Se agregan ingredientes
     public void agregarIngrediente(Ingrediente ingrediente) {
 
         ingredientes.add(ingrediente);
 
-        // Se guarda en elstack
+        // Se guarda en el stack
         historial.push(ingrediente);
 
         System.out.println(
@@ -39,7 +35,7 @@ public class Pizza {
         );
     }
 
-    // Se deshacen los último ingrediente
+    // Se deshace el último ingrediente
     public void deshacer() {
 
         if (!historial.isEmpty()) {
@@ -75,19 +71,25 @@ public class Pizza {
         System.out.println("\nIngredientes:");
 
         for (Ingrediente i : ingredientes) {
-            System.out.println("- " + i.getNombre());
+
+            System.out.println(
+                    "- " + i.getNombre()
+            );
         }
     }
 
     public ArrayList<Ingrediente> getIngredientes() {
+
         return ingredientes;
     }
 
     public String getTamano() {
+
         return tamano;
     }
 
     public boolean isExtraQueso() {
+
         return extraQueso;
     }
 }

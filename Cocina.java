@@ -3,7 +3,7 @@ import java.util.Queue;
 
 public class Cocina {
 
-    //Cola de órdenes
+    //Cola de las órdenes
     
     private Queue<Orden> colaOrdenes;
 

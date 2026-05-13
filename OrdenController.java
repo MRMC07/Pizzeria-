@@ -9,7 +9,7 @@ public class OrdenController {
         this.cocina = cocina;
     }
 
-    // Crear orden
+    // Se crea la orden
     public void crearOrden(Orden orden) {
 
         cocina.agregarOrden(orden);
