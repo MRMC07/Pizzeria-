@@ -9,17 +9,11 @@ public class Pizza {
     // Extra queso
     private boolean extraQueso;
 
-    /*
-     ARRAYLIST
-     ------------------------
-     Guarda todos los ingredientes
-    */
+    // todos los ingredientes actuales en la pizza 
+
     private ArrayList<Ingrediente> ingredientes;
 
-    /*
-     STACK
-     ------------------------
-     Guarda historial para deshacer
+    // Aca se usa un stack para guarda el historial y así poder deshacer
     */
     private Stack<Ingrediente> historial;
 
@@ -32,12 +26,12 @@ public class Pizza {
         historial = new Stack<>();
     }
 
-    // Agregar ingrediente
+    // Se agregan ingrediente
     public void agregarIngrediente(Ingrediente ingrediente) {
 
         ingredientes.add(ingrediente);
 
-        // Guardamos en stack
+        // Se guarda en elstack
         historial.push(ingrediente);
 
         System.out.println(
@@ -45,7 +39,7 @@ public class Pizza {
         );
     }
 
-    // Deshacer último ingrediente
+    // Se deshacen los último ingrediente
     public void deshacer() {
 
         if (!historial.isEmpty()) {
@@ -66,7 +60,7 @@ public class Pizza {
         }
     }
 
-    // Mostrar pizza
+    // Se muestra la pizza
     public void mostrarPizza() {
 
         System.out.println("\n===== PIZZA ACTUAL =====");

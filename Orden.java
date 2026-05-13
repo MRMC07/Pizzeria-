@@ -10,11 +10,7 @@ public class Orden {
 
     private boolean extraQueso;
 
-    /*
-     ARRAYLIST
-     ------------------------
-     Ingredientes esperados
-    */
+    //Lista de ingredientes esperados para esta orden
     private ArrayList<Ingrediente> ingredientesEsperados;
 
     public Orden(
@@ -42,7 +38,7 @@ public class Orden {
         ingredientesEsperados.add(ingrediente);
     }
 
-    // Mostrar orden
+    // Mostrar la orden
     public void mostrarOrden() {
 
         System.out.println("\n===== ORDEN ACTUAL =====");
