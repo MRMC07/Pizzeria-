@@ -24,7 +24,7 @@ public class Juego {
         menu();
     }
 
-    // Crear órdenes
+    // Se creana las órdenes
     public void crearOrdenes() {
 
         Orden o1 = new Orden(1, "Grande", true);
@@ -47,7 +47,7 @@ public class Juego {
         cocina.agregarOrden(o2);
     }
 
-    // Menú
+    // Este es el menú que se mostrara en el juego
     public void menu() {
 
         int opcion;
