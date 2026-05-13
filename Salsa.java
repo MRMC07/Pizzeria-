@@ -1,6 +1,7 @@
 public class Salsa extends Ingrediente {
 
-    public Salsa(String nombre, double precio) {
-        super(nombre, precio);
+    public Salsa(String nombre) {
+
+        super(nombre);
     }
 }

@@ -29,18 +29,18 @@ public class Juego {
 
         Orden o1 = new Orden(1, "Grande", true);
         o1.agregarIngrediente(
-                new Topping("Pepperoni", 5)
+                new Topping("Pepperoni")
         );
         o1.agregarIngrediente(
-                new Topping("Jamon", 4)
+                new Topping("Jamon")
         );
 
         Orden o2 = new Orden(2, "Mediana", false);
         o2.agregarIngrediente(
-                new Topping("Piña", 3)
+                new Topping("Piña")
         );
         o2.agregarIngrediente(
-                new Topping("Camaron", 6)
+                new Topping("Camaron")
         );
 
         cocina.agregarOrden(o1);
@@ -70,8 +70,7 @@ public class Juego {
                 case 1:
                     pizza.agregarIngrediente(
                             new Topping(
-                                    "Pepperoni",
-                                    5
+                                    "Pepperoni"
                             )
                     );
                     break;
@@ -79,8 +78,7 @@ public class Juego {
                 case 2:
                     pizza.agregarIngrediente(
                             new Topping(
-                                    "Jamon",
-                                    4
+                                    "Jamon"
                             )
                     );
                     break;
@@ -88,8 +86,7 @@ public class Juego {
                 case 3:
                     pizza.agregarIngrediente(
                             new Topping(
-                                    "Piña",
-                                    3
+                                    "Piña"
                             )
                     );
                     break;
@@ -97,8 +94,7 @@ public class Juego {
                 case 4:
                     pizza.agregarIngrediente(
                             new Topping(
-                                    "Camaron",
-                                    6
+                                    "Camaron"
                             )
                     );
                     break;
